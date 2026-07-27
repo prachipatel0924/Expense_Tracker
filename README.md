@@ -46,7 +46,7 @@ A professional desktop expense management application built with Python, Tkinter
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/expense-tracker.git
+git clone https://github.com/prachipatel0924/Expense_Tracker.git
 
 # Or download and extract the ZIP file
 ```
@@ -238,6 +238,6 @@ This project is for educational and portfolio purposes.
 
 ## Author
 
-**Your Name** - MCA Final Year Project
-- GitHub: [your-github-username]
-- Email: [your-email]
+**Prachi Patel** - MCA Final Year Project
+- GitHub: [prachipatel0924](https://github.com/prachipatel0924)
+- Email: prachipatel0924@gmail.com
